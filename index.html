@@ -1,24 +1,227 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
+
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 5</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 5 Kínder</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: ¡Descubriendo los Ojos Mágicos de Dart!</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Identificar cómo una máquina "siente" su entorno (a través de un sensor).</li>
+<li>Comparar los "sentidos" de una máquina con los sentidos humanos.</li>
+<li>Fomentar la curiosidad y la exploración.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Creación de un camino para Dart y verbalización de la analogía entre el sensor del robot y los ojos humanos.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Dart The Chameleon</li>
+<li>Papel grande (rotafolio)</li>
+<li>Marcador negro grueso</li>
+<li>Juguetes con botones que hacen ruido o luz.</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse).</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Hola, Exploradores! Despertando Nuestros Sentidos ⏰ 5 min</h2>
+<p>Es hora de despertar nuestro cuerpo y mente, ¡y descubrir qué nos ayuda a explorar el mundo!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡A Mover el Cuerpo y Sentir! ⏰ 3 min</h3>
+<p>El facilitador guía un juego interactivo donde los niños señalan y nombran las partes del cuerpo asociadas con los cinco sentidos, como ojos para ver, oídos para escuchar, etc. Anímales a realizar un movimiento o gesto divertido con cada sentido que nombren. (Proyectar Diapositiva 1)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Hola, hola, mis pequeños exploradores y exploradoras! ¡Qué emoción tenerlos listos para una nueva aventura! Hoy vamos a despertar nuestros superpoderes, ¡nuestros sentidos! A ver, ¿con qué vemos el mundo? ¡Con nuestros ojos, claro! ¡Toc, toc a los ojos! (Toca tus ojos y anima a los niños a hacer lo mismo). ¡Muy bien! ¿Y con qué escuchamos las canciones más bonitas y los sonidos de los animales? ¡Con nuestras orejas! ¡Sacude esas orejitas! (Sacude tus orejas de forma divertida). ¡Excelente! ¿Y para oler una flor o una galleta? ¡Nuestra nariz! (Haz como si olieras algo delicioso). ¿Y para probar una manzana? ¡Nuestra boca y lengua! (Haz un gesto de saborear). ¿Y para sentir un abrazo o el sol? ¡Nuestras manos y piel! (Acaricia tu brazo). ¡Muy bien, mis campeones de los sentidos!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Preparándonos para la Sorpresa ⏰ 2 min</h3>
+<p>El facilitador crea expectación sobre la llegada de un nuevo "amigo" al salón, preparando a los niños para conocer a Dart. Se les invita a pensar cómo este nuevo amigo podría "ver" el mundo. (Proyectar Diapositiva 2)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Fantástico! Ya hemos calentado nuestros sentidos. ¡Pero hoy tengo una sorpresa muy especial! Un nuevo amigo viene a visitarnos, ¡y es un amigo un poco diferente a nosotros! Él también 'siente' el mundo, pero de una manera muy, muy peculiar. ¿Creen que tiene ojos como nosotros? ¿Oídos como nosotros? ¡Mmmm! ¡Vamos a descubrirlo juntos en nuestra próxima misión! ¡Prepárense para una aventura tecnológica!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: ¡Conociendo a Dart: Nuestro Amigo Robot y sus Ojos Escondidos! ⏰ 10 min</h2>
+<p>En esta misión, nos preparamos para conocer a un nuevo amigo muy especial y descubrir cómo 've' el mundo, ¡sin tener ojitos como los nuestros!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: La Gran Presentación de Dart ⏰ 5 min</h3>
+<p>El facilitador presenta al robot Dart The Chameleon. Anima a los niños a observar y hacer preguntas sobre él, enfocándose en su apariencia y si parece tener los sentidos humanos. Muestra a Dart de diferentes ángulos. (Proyectar Diapositiva 3)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Equipo, atención! ¡Les tengo una sorpresa increíble! ¡Aquí está nuestro nuevo amigo! Su nombre es Dart, ¡el Camaleón Robot! (Presenta a Dart con emoción, déjalo a la vista de todos). Mírenlo bien. Es de color verde, tiene unas rueditas... A ver, mis detectives, ¿ustedes creen que Dart tiene ojos como nosotros para ver? (Espera respuestas). ¿Y orejitas para escuchar? (Espera respuestas). ¡Mmm, qué buena pregunta! ¡Parece que no tiene ojos ni orejas como las nuestras, verdad?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Descubriendo el "Ojo" Especial de Dart ⏰ 5 min</h3>
+<p>El facilitador, con cuidado, da la vuelta a Dart para mostrar su sensor de línea ubicado en la parte inferior. Explica que este es su "ojo especial" o "superpoder" para "sentir" el camino, comparándolo de forma lúdica con un sentido, aunque diferente al nuestro. Permite que los niños lo vean de cerca si es seguro. (Proyectar Diapositiva 4)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Pero no se preocupen! Aunque no tiene ojos como los nuestros, Dart tiene un secreto, ¡un superpoder! Si le damos la vuelta con mucho, mucho cuidado, ¡miren bien! (Voltea a Dart). ¿Ven esto de aquí abajo? (Señala el sensor). ¡Este es su 'ojo' especial! ¡Es un sensor! ¡Con esto, Dart puede 'sentir' el camino! ¡Es como si tuviera un ojo mágico que solo ve líneas! ¿Verdad que es fascinante? Es diferente a nuestros ojos, ¡pero igual de increíble a su manera! ¡Hoy vamos a ayudar a Dart a usar su superpoder!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡Manos a la Obra! Creando Caminos Mágicos para Dart ⏰ 20 min</h2>
+<p>¡Ahora es nuestro turno de ser los ingenieros y diseñadores de caminos! Ayudaremos a Dart a explorar dibujando rutas que él pueda seguir con su sensor especial.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Preparando el Terreno y el Primer Camino ⏰ 5 min</h3>
+<p>El facilitador despliega el papel grande (rotafolio) en el suelo o sobre una mesa accesible para todos los niños. Dibuja una línea negra simple (recta o con una curva suave y clara) como ejemplo inicial. Invita a los niños a observar atentamente cómo se dibuja la línea. (Proyectar Diapositiva 5)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien, equipo de ingenieros y diseñadores! Para que Dart pueda mostrar su superpoder, ¡necesitamos construirle un camino muy especial! ¿Listos para usar nuestro marcador mágico? ¡Vamos a dibujar una línea negra bien derechita o con curvas suaves en este papel gigante! (Mientras dibujas la línea, habla en voz alta). ¡Miren cómo hago esta línea! ¡Es importante que sea de un color oscuro y que sea clara para el ojo especial de Dart! ¡Recuerden, esta línea es como el mapa secreto para Dart! Cuando esté lista, ¡Dart la seguirá con su superpoder!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Dart en Acción y Nuestros Diseños! ⏰ 15 min</h3>
+<p>El facilitador coloca a Dart sobre la línea recién dibujada y lo activa para que los niños observen cómo la sigue. Luego, organiza a los niños en equipos pequeños (o de forma individual si el grupo lo permite y hay suficientes materiales) para que cada uno dibuje sus propias líneas en diferentes secciones del papel. Fomenta la experimentación con diferentes tipos de líneas (curvas, rectas, más gruesas, más delgadas) y anímalos a probar si Dart las sigue. (Proyectar Diapositiva 6)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, atención! ¿Listos para la magia? ¡Vamos a ver a Dart seguir nuestra primera línea! (Coloca a Dart y actívalo). ¡Wow, miren cómo va! ¡Es como si tuviera un imán en su ojito! ¡Increíble! Ahora, ¡es su turno! En sus equipos (o individualmente, según el caso), cada quien puede dibujar su propio camino. ¿Qué tipo de línea le harán a Dart? ¿Una recta como una carretera? ¿O una curva como una montaña rusa? ¡Usen el marcador negro y hagan líneas claras! ¡Experimenten, mis pequeños genios! ¿Qué creen que pasaría si la línea es muy delgada? ¿Y si es muy, muy gruesa? ¿Y si hacen un círculo? ¡Vamos a descubrirlo juntos! Ayuden a Dart a encontrar su camino. ¡No hay caminos equivocados, solo nuevas aventuras para Dart!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: ¡Misión Cumplida! Reflexionando sobre los 'Ojos' de Dart y los Nuestros ⏰ 5 min</h2>
+<p>Es el momento de compartir nuestras experiencias, celebrar nuestros logros y entender mejor cómo Dart y nosotros 'vemos' el mundo, ¡cada uno a su manera!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Compartiendo Aventuras y Descubrimientos ⏰ 3 min</h3>
+<p>El facilitador reúne al grupo en un círculo para una breve conversación. Invita a los niños a compartir sus observaciones sobre cómo Dart siguió sus líneas y qué les pareció más divertido o sorprendente de la actividad. Fomenta la participación de todos. (Proyectar Diapositiva 7)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente trabajo, equipo! ¡Todos crearon caminos increíbles para Dart y lo ayudaron a explorar! ¡Felicidades! A ver, ¿quién me quiere contar qué fue lo que más les sorprendió de Dart? ¿Cómo creen que sabe a dónde ir cuando sigue la línea? (Anima a los niños a pensar en el sensor). ¿Fue divertido dibujar sus caminos? ¿Qué tipo de camino le gustó más a Dart? ¡Cuéntenme todo lo que descubrieron!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: El Gran Comparativo y Despedida ⏰ 2 min</h3>
+<p>El facilitador guía una discusión final, comparando el sensor de Dart con los ojos humanos. Refuerza el concepto de que las máquinas "sienten" de forma diferente a nosotros, pero ambas son maneras válidas de percibir el mundo. Finaliza con una felicitación y reconocimiento a la curiosidad de los niños. (Proyectar Diapositiva 8)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Ahora viene la pregunta del millón! Si Dart 've' con su sensor especial, ¿con qué vemos nosotros el mundo? (Espera la respuesta: ¡Con nuestros ojos!). ¡Exacto! ¡Con nuestros ojos! ¡Pero son diferentes, ¿verdad?! Nuestros ojos ven colores, formas, caras, la luna, las estrellas... ¡y Dart solo ve esa línea negra! ¡Qué interesante! Hoy aprendimos que las máquinas como Dart también tienen sus propias maneras de 'sentir' el mundo, ¡y no necesitan ojos como los nuestros para explorar! ¡Felicidades, mis pequeños científicos y exploradores! ¡Misión cumplida! ¡Son unos genios de la tecnología y la curiosidad! ¡Bravo, bravo, bravo! ¡Nos vemos en la próxima aventura!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
